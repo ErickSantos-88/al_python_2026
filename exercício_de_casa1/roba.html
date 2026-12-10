@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <title>Página Simples</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    .container {
+      width: 700px;
+      margin: 0 auto;
+      border: 1px solid #000;
+    }
+
+    .topo {
+      border-bottom: 1px solid #000;
+      padding: 10px;
+    }
+
+    .destaque {
+      border-bottom: 1px solid #000;
+      padding: 60px;
+      text-align: center;
+    }
+
+    .caixa-centro {
+      display: inline-block;
+      border: 1px solid #000;
+      padding: 15px 30px;
+    }
+
+    .meio {
+      display: flex;
+    }
+
+    .lateral {
+      width: 25%;
+      border-right: 1px solid #000;
+      padding: 15px;
+    }
+
+    .grade {
+      width: 75%;
+      padding: 15px;
+    }
+
+    .linha {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 15px;
+    }
+
+    .linha:last-child {
+      margin-bottom: 0;
+    }
+
+    .caixa {
+      flex: 1;
+      border: 1px solid #000;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .rodape {
+      border-top: 1px solid #000;
+      padding: 12px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topo">Topo</div>
+
+    <div class="destaque">
+      <div class="caixa-centro">Destaque</div>
+    </div>
+
+    <div class="meio">
+      <div class="lateral">Lateral</div>
+
+      <div class="grade">
+        <div class="linha">
+          <div class="caixa">1</div>
+          <div class="caixa">2</div>
+          <div class="caixa">3</div>
+        </div>
+        <div class="linha">
+          <div class="caixa">4</div>
+          <div class="caixa">5</div>
+          <div class="caixa">6</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rodape">Footer</div>
+  </div>
+</body>
+</html>
