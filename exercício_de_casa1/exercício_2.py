@@ -1,5 +1,5 @@
 def ordenar_lista(numeros):
-    lista = numeros.copy()  # Evita alterar a lista original por acidente
+    lista = numeros.copy()
     tamanho = len(lista)
 
     for i in range(tamanho):
