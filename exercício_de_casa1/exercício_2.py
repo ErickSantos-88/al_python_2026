@@ -10,7 +10,6 @@ def ordenar_lista(numeros):
     return lista
 
 
-# Exemplo de uso
 valores = [5, 2, 9, 1, 5, 3]
 print("Original:", valores)
 print("Ordenada:", ordenar_lista(valores))
